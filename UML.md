@@ -6,4 +6,4 @@ https://lucid.app/lucidchart/invitations/accept/90767bdb-6d11-4059-9578-95f5f2e9
 
 ***
 
-![301 UML](https://github.com/CMPUT301W21T25/the-boolies/blob/main/doc/UML.PNG?raw=true)
+![301 UML](https://github.com/CMPUT301W21T25/the-boolies/blob/main/doc/UML.PNG)
