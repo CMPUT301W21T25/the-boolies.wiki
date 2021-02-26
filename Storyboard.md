@@ -1,4 +1,4 @@
-Storyboard, Version 1, February 25, 2020
+Storyboard Version 1, February 25, 2020
 ***
 [Storyboard Link](https://miro.com/app/board/o9J_lXMmdis=/)
 ***
