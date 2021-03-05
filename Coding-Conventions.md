@@ -9,6 +9,8 @@
 * List view ID: xList
 ### Text Views
 * Header ID: xHeader
+### Buttons
+* (New Experiment/Browse Experiment) Button ID: xButton
 ## Experiment Content
 ### Content File Name
 * experiment_content
@@ -27,6 +29,8 @@
 * List view ID: xList
 ### Text Views
 * Header ID: xHeader
+### Buttons
+* (New Trial) Button ID: xButton
 ## Trial Content
 ### Content File Name
 * trial_content
