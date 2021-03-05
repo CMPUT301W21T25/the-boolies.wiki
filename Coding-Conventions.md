@@ -11,7 +11,7 @@
 * Header ID: xHeader
 ## Experiment Content
 ### Content File Name
-* y_content
+* experiment_content
 ### Text Views
 * Experiment name ID: ExperimentName
 * Experiment date ID: ExperimentDate
@@ -29,7 +29,7 @@
 * Header ID: xHeader
 ## Trial Content
 ### Content File Name
-* y_content
+* trial_content
 ### Text Views
 * Experiment name (that trial was done for) ID: ForExperiment
 * Trial date ID: TrialDate
