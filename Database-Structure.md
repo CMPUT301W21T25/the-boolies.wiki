@@ -5,7 +5,7 @@ Database Structure Version 1, March 5, 2021
 
 ***
 
-![301 Database Structure](https://github.com/CMPUT301W21T25/the-boolies/blob/main/doc/DatabaseStructureSmaller.png)
+![301 Database Structure](https://github.com/CMPUT301W21T25/the-boolies/blob/main/doc/DatabasePlanningSmaller.png)
 
 ***
 
