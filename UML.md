@@ -6,7 +6,7 @@ UML Version 1, February 26, 2021
 
 ***
 
-![301 UML](https://github.com/CMPUT301W21T25/the-boolies/blob/main/doc/SmallerUML.png)
+![301 UML](https://github.com/CMPUT301W21T25/the-boolies/blob/main/doc/UMLPart3.png)
 
 ***
 
