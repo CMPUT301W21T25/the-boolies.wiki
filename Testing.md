@@ -31,7 +31,7 @@ A single firestore function requires multiple objects, and invokes many methods.
 
 This one function requires mock objects FirebaseFirestore, DocumentSnapshot, DocumentReference and more. We would also have to hard-code return values that would 'simulate' a fully functional firestore database. For example, we would have to use Mockito to explicitly set what the .collection method would return (it returns a firestore collectionReference, something that would also have to be mocked). Not only that, but every other method that isn't standard java (.document, .addSnapshotListener etc.) would have to be simulated as well. This made Mockito an impractical solution for our problem.
 
-Note: certain core functionalities and classes of our app do not require firestore, these functionalities can be unit tested normally.
+Note: certain core functionalities and classes of our app do not require firestore, these functionalities can be unit tested easily with Mockito.
 
 ***
 
