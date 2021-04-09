@@ -1,1 +1,15 @@
 One of the challenges that we ran into while developing our project was the creation of unit, ui, and firestore tests.
+
+## INTENT TESTING:
+The asynchronous nature of firestore made Intent testing a bit of a challenge. However, the Espresso testing framework allows for the creation and use of Idle detection listeners or delays. It also allows us to perform more complex tasks such as swiping or scrolling. 
+
+## UNIT TESTING:
+Our project utilizes a firestore database quite heavily in order to keep all our data updated, reduce the space that our app requires, and fetch/write data asynchronously. This means that most of our manager classes use firestore methods in some way or another.
+
+### Problem:
+Unit tests are local, meaning that they are incompatible with any classes that invoke firestore methods. From the android documentation:
+
+_Unit tests that run on your local machine only. These tests are compiled to run locally on the Java Virtual Machine (JVM) to minimize execution time. If your tests depend on objects in the Android framework, we recommend using Robolectric. For tests that depend on your own dependencies, use mock objects to emulate your dependencies' behavior._
+
+This means that we had to get creative with our unit testing strategy. At first, we tried _Mockito_, an object-mocking framework. Mockito allowed us to create mock firestore instances, as well as hard-code return values for specific firestore methods. 
+
