@@ -7,7 +7,7 @@ The asynchronous nature of firestore made intent testing a bit of a challenge. H
 Our project utilizes a firestore database quite heavily in order to keep all our data updated, reduce the space that our app requires, and fetch/write data asynchronously. This means that most of our manager classes use firestore methods in some way or another.
 
 ### Problem 1:
-Unit tests are local, meaning that they are incompatible with any classes that invoke firestore methods. From the android documentation:
+Unit tests are local, meaning that they are incompatible with any classes that invoke firestore methods. From the [android documentation](https://developer.android.com/training/testing/unit-testing):
 
 _Unit tests that run on your local machine only. These tests are compiled to run locally on the Java Virtual Machine (JVM) to minimize execution time. If your tests depend on objects in the Android framework, we recommend using Robolectric. For tests that depend on your own dependencies, use mock objects to emulate your dependencies' behavior._
 
