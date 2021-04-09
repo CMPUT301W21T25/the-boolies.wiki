@@ -6,10 +6,24 @@ The asynchronous nature of firestore made intent testing a bit of a challenge. H
 ## UNIT TESTING:
 Our project utilizes a firestore database quite heavily in order to keep all our data updated, reduce the space that our app requires, and fetch/write data asynchronously. This means that most of our manager classes use firestore methods in some way or another.
 
-### Problem:
+### Problem 1:
 Unit tests are local, meaning that they are incompatible with any classes that invoke firestore methods. From the android documentation:
 
 _Unit tests that run on your local machine only. These tests are compiled to run locally on the Java Virtual Machine (JVM) to minimize execution time. If your tests depend on objects in the Android framework, we recommend using Robolectric. For tests that depend on your own dependencies, use mock objects to emulate your dependencies' behavior._
 
 This means that we had to get creative with our unit testing strategy. At first, we tried _Mockito_, an object-mocking framework. Mockito allowed us to create mock firestore instances, as well as hard-code return values for specific firestore methods. 
 
+### Problem 2:
+A single firestore function requires multiple objects, and invokes many methods. See this small firestore function in our UserManager class:
+
+    `public void FB_FetchOwnedExperimentKeys(String id, FirestoreStringCallback fsCallback){ 
+        db.collection("UserProfile").document(id).addSnapshotListener(new EventListener<DocumentSnapshot>() {
+            @Override
+            public void onEvent(@Nullable DocumentSnapshot doc, @Nullable FirebaseFirestoreException error) {
+                if(doc != null && doc.exists()){
+                    ArrayList<String> key = (ArrayList<String>) doc.get("ownedExperiments");
+                    fsCallback.onCallback(key);
+                }
+            }
+        });
+    }`
