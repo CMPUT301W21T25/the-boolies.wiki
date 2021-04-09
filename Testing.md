@@ -37,4 +37,4 @@ Note: certain core functionalities and classes of our app do not require firesto
 
 ### Solution:
 ## Firestore Emulation
-The firestore emulator is a fully-functional firestore database that operates locally on your own machine. 
+The firestore emulator is a fully-functional firestore database that operates locally on your own machine. This allows us to write and test our firestore functions in a separate environment, away from our main database. Our development environment can be easily configured to work with the firstore emulator instead of our main database. The emulated database does not retain any information, so it's a clean slate on each run. The firestore emulator allowed us to write and test functionality so that we could be sure that it was behaving expectedly, before putting it straight into our main database, and potentially creating data inconsistencies which may eventually require a complete database wipe.
