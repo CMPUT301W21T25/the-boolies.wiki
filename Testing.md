@@ -1,7 +1,7 @@
 One of the challenges that we ran into while developing our project was the creation of unit, ui, and firestore tests.
 
 ## INTENT TESTING:
-The asynchronous nature of firestore made Intent testing a bit of a challenge. However, the Espresso testing framework allows for the creation and use of Idle detection listeners or delays. It also allows us to perform more complex tasks such as swiping or scrolling. 
+The asynchronous nature of firestore made intent testing a bit of a challenge. However, the Espresso testing framework allows for the creation and use of idle detection listeners or delays. It also makes it easy to test more complex tasks such as swiping or scrolling. 
 
 ## UNIT TESTING:
 Our project utilizes a firestore database quite heavily in order to keep all our data updated, reduce the space that our app requires, and fetch/write data asynchronously. This means that most of our manager classes use firestore methods in some way or another.
