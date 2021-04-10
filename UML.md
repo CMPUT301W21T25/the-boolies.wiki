@@ -6,7 +6,7 @@ UML Version 1, February 26, 2021
 
 ***
 
-![301 UML](https://github.com/CMPUT301W21T25/the-boolies/blob/main/doc/301ExperimentApp(1).png)
+![301 UML](https://github.com/CMPUT301W21T25/the-boolies/blob/main/doc/301%20Experiment%20App%20(1).png)
 
 ***
 
